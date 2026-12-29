@@ -1,0 +1,33 @@
+import java.util.*;
+
+class Program413
+{
+    public static void main(String A[])
+    {
+        ArrayList <Integer> aobj = new ArrayList<Integer>();
+
+        aobj.add(11); 
+        aobj.add(21);
+        aobj.add(51);
+        aobj.add(101); 
+        aobj.add(111);
+ 
+         int iSum = 0;
+
+        for(int iCnt = 0; iCnt < aobj.size(); iCnt++)
+        {
+             
+            iSum = iSum + aobj.get(iCnt);
+
+        }
+
+            System.out.println(iSum);
+
+            aobj.clear();
+            System.out.println(aobj);
+       
+
+        
+        
+    }
+}
